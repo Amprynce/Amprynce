@@ -52,12 +52,7 @@ Programming Languages
 
 
 **Tools & Platforms**
-- Git and GitHub
-- Visual Studio Code
-- Postman
-- npm
-- Vercel
-- Linux and Command Line
+
 
 **Emerging Technologies**
 - Artificial Intelligence and Machine Learning
