@@ -64,10 +64,7 @@ Programming Languages
 
 
 **Emerging Technologies**
-- Artificial Intelligence and Machine Learning
-- Internet of Things (IoT)
-- Embedded Systems
-- Cloud Technologies
+
 
 ## Engineering Philosophy
 
