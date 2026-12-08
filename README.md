@@ -3,6 +3,32 @@
 ### Software Engineer | Full-Stack Developer | Technology & Innovation Enthusiast
 
 
+const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&";
+
+function scrambleText(element, originalText) {
+  let iteration = 0;
+
+  const interval = setInterval(() => {
+    element.innerText = originalText
+      .split("")
+      .map((char, index) => {
+        if (index < iteration) return char;
+        if (char === " ") return " ";
+
+        return letters[
+          Math.floor(Math.random() * letters.length)
+        ];
+      })
+      .join("");
+
+    if (iteration >= originalText.length) {
+      clearInterval(interval);
+    }
+
+    iteration += 0.5;
+  }, 30);
+}
+
 
 
 
