@@ -3,6 +3,25 @@
 ### Software Engineer | Full-Stack Developer | Technology & Innovation Enthusiast
 
 
+<div align="center">
+
+# Software Engineer | Full-Stack Developer
+### Technology & Innovation Enthusiast
+
+</div>
+
+<div style="border: 2px solid #30363d; border-radius: 10px; padding: 20px;">
+
+I am an aspiring **Software Engineer** passionate about designing, developing, and building technology-driven solutions that solve real-world problems.
+
+My interests lie in **software engineering, full-stack development, intelligent systems, database engineering, and emerging technologies.**
+
+I believe great software is not simply about writing code; it is about understanding problems, designing effective solutions, and transforming ideas into reliable, scalable, and meaningful products.
+
+My approach to engineering is driven by curiosity, continuous learning, practical experimentation, and a commitment to building technology that makes a difference.
+
+</div>
+
 
 ---
 
