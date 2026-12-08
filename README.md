@@ -29,23 +29,6 @@ Programming Languages
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 
-**Programming Languages**
-- JavaScript
-- Python
-- SQL
-- HTML5
-- CSS3
-
-**Frontend Development**
-- React.js
-- Next.js
-- Tailwind CSS
-- Responsive Web Design
-
-**Backend Development**
-- Node.js
-- Express.js
-- RESTful API Development
 
 **Databases**
 - PostgreSQL
