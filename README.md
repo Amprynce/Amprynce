@@ -90,18 +90,6 @@ My engineering philosophy is built around:
 - **Embrace Challenges:** Treat debugging, experimentation, and complex problems as opportunities for growth.
 - **Collaborate and Innovate:** Exchange knowledge, contribute ideas, and build better solutions through teamwork.
 
-## Current Learning & Development Focus
-
-I am continuously strengthening my expertise in modern software engineering, with particular attention to:
-
-- Advanced JavaScript and modern frontend development.
-- Backend architecture and scalable application development.
-- Relational database engineering and data management.
-- Secure authentication and application security.
-- Artificial Intelligence and intelligent applications.
-- Cloud infrastructure and deployment.
-- Software design principles and engineering best practices.
-
 ## Beyond the Code
 
 I am interested in the intersection of software engineering and other technological disciplines. I enjoy exploring how software can integrate with intelligent systems, connected devices, automation, and data-driven technologies.
