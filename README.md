@@ -9,7 +9,7 @@
   />
 </p>
 
-<p align="center">
+<p p align="center" style="color: #4B5320;">
   Building practical, scalable, and meaningful software
   through technology and innovation.
 </p>
