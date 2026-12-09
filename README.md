@@ -1,7 +1,5 @@
 # MANZI PRINCE Peter
 
-### Software Engineer | Full-Stack Developer | Technology & Innovation Enthusiast
-
 <h1 align="center">Hi, I'm Amprynce</h1>
 
 <p align="center">
