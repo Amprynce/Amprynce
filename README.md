@@ -2,7 +2,19 @@
 
 ### Software Engineer | Full-Stack Developer | Technology & Innovation Enthusiast
 
+<h1 align="center">Hi, I'm Amprynce</h1>
 
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Engineer;Full-Stack+Developer;Technology+%26+Innovation+Enthusiast;Building+Solutions+That+Matter"
+    alt="Software Engineer | Full-Stack Developer | Technology and Innovation Enthusiast"
+  />
+</p>
+
+<p align="center">
+  Building practical, scalable, and meaningful software
+  through technology and innovation.
+</p>
 
 ---
 
