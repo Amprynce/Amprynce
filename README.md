@@ -118,4 +118,4 @@ I am always interested in meaningful technical discussions, challenging projects
 
 ---
 
-*Thank you for visiting my GitHub profile. Feel free to explore my repositories and discover what I am building.*
+
