@@ -9,9 +9,11 @@
   />
 </p>
 
-<p p align="center" style="color: #4B5320;">
-  Building practical, scalable, and meaningful software
-  through technology and innovation.
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1&pause=999999&color=4B5320&center=true&vCenter=true&width=700&lines=Building+practical%2C+scalable%2C+and+meaningful+software+through+technology+and+innovation."
+    alt="Building practical, scalable, and meaningful software through technology and innovation."
+  />
 </p>
 
 ---
