@@ -119,3 +119,10 @@ I am always interested in meaningful technical discussions, challenging projects
 ---
 
 
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=8B949E&center=true&vCenter=true&width=850&height=35&lines=Thank+you+for+visiting+my+GitHub+profile.+Feel+free+to+explore+my+repositories+and+discover+what+I+am+building."
+    alt="Thank you for visiting my GitHub profile."
+  />
+</p>
+
