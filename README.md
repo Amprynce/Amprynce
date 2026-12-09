@@ -18,8 +18,6 @@
 
 ---
 
-## Professional I
-
 ## Technologies & Tools
 
 Programming Languages
