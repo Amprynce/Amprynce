@@ -56,7 +56,7 @@ Programming Languages
 ![PostGIS](https://img.shields.io/badge/PostGIS-008BB9?style=for-the-badge&logo=postgresql&logoColor=white)
 
 
-**Tools & Platforms**
+## Tools & Platforms
 
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
