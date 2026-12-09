@@ -68,7 +68,7 @@ Programming Languages
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 
-**Emerging Technologies**
+** Emerging Technologies**
 
 
 ![AI](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white)
