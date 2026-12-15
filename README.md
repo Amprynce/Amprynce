@@ -48,7 +48,7 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
   <img
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" height="45" alt="React"/>
   <img
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/next.js/next.js-original.svg" width="45" height="45" alt="Next.js"/>
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="45" height="45" alt="Next.js"/>
 </p>
 
 ## Backend Development
