@@ -24,10 +24,6 @@ Programming Languages
 
 
 
-
-
-
-
 ## Web Fundamentals
 
 
