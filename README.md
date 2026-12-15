@@ -36,7 +36,8 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
 
 ## Web Fundamentals
 <p align="left">
-  
+  <img
+    src= "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/>
 </p>
 
 ## Frontend Development
