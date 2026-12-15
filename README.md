@@ -35,10 +35,9 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
 
 
 ## Web Fundamentals
-
-
-
-
+<p align="left">
+  
+</p>
 
 ## Frontend Development
 
