@@ -72,7 +72,7 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
     <img
       src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="45" height="45" alt="Supabase"/>
       <img
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-orignal.svg" width="45" height="45" alt="MariaDB"/>
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" width="45" height="45" alt="MariaDB"/>
   
 </p>
 
