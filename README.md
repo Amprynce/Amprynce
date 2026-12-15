@@ -95,7 +95,7 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
 **Emerging Technologies**
 <p>
   <img
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorFlow/tensorFlow-original.svg" width="45" height="45" alt="MachineLearning"/>
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="45" height="45" alt="MachineLearning"/>
 </p>
 
 **My journey is driven by curiosity, strengthened by consistency, and defined by what I build.**
