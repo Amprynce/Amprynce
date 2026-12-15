@@ -40,8 +40,6 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
     src= "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/>
 <img
   src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/>
-  <img
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html/html-original.svg" width="45" height="45" alt="HTML"/>
 </p>
 
 ## Frontend Development
