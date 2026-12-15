@@ -95,14 +95,6 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
 **Emerging Technologies**
 
 
-
-
-
-
-
-
-
-
 **My journey is driven by curiosity, strengthened by consistency, and defined by what I build.**
 
 ---
