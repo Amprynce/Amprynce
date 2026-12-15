@@ -99,7 +99,7 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=tensorflow&logoColor=orange)
 ![IoT](https://img.shields.io/badge/Internet_of_Things-0082FC?style=for-the-badge&logo=arduino&logoColor=white)
 ![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Cloud](https://img.shields.io/badge/Cloud_Technologies-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
 
 
 
