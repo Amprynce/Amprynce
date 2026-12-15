@@ -56,11 +56,14 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
 </p>
 
 ## Backend Development
-
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/RESTful_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+<p>
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js"/>
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/expressjs/expressjs-original.svg" width="45" height="45" alt="Express.js"/>
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/resfulapis/restfulapis-original.svg" width="45" height="45" alt="Restful Apis"/>
+</p>
 
 ## Databases
 
