@@ -66,7 +66,15 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
 </p>
 
 ## Databases
-
+<p align="left">
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" height="45" alt="PostgreSQL"/>
+    <img
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="45" height="45" alt="Supabase"/>
+      <img
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-orignal.svg" width="45" height="45" alt="MariaDB"/>
+  
+</p>
 
 ## Tools & Platforms
 
