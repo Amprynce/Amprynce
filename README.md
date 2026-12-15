@@ -93,9 +93,13 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
 </p>
 
 **Emerging Technologies**
-<p>
+<p align="left">
   <img
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="45" height="45" alt="MachineLearning"/>
+  <img
+    src="https://cdn.simpleicons.org/openai/FFFFFF" width="45" height="45" alt="Artificial Intelligence"/>
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="45" height="45" alt="Internet of Things"/>
 </p>
 
 **My journey is driven by curiosity, strengthened by consistency, and defined by what I build.**
