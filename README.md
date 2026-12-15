@@ -23,7 +23,7 @@
 Programming Languages
 <p align="left">
   <img
-   src = ""/>
+   src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript">
 </p>
 
 
