@@ -97,8 +97,6 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-or
   <img
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="45" height="45" alt="MachineLearning"/>
   <img
-    src="https://cdn.simpleicons.org/openai/412991" width="45" height="45" alt="OpenAi"/>
-  <img
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="45" height="45" alt="Internet of Things"/>
 </p>
 
